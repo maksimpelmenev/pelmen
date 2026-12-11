@@ -7,6 +7,7 @@ def main():
         return
 
     print(f"Сумма: {first + second:g}")
+    print(f"Разность: {first - second:g}")
 
 
 if __name__ == "__main__":
